@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME Sistem 1 - Tedarikçi Ekle",
+  "Type": "Screen",
+  "Id": "DyJOYMPZOUeOOUF0T1ofow",
+  "Reference": "UMBnnWs3CEOd91ASEXQ89g/DyJOYMPZOUeOOUF0T1ofow",
+  "ParentRef": "UMBnnWs3CEOd91ASEXQ89g/KyCHk31tzka4g8DnQwSHtg",
+  "Created": "2026-06-21T16:53:07.6207303Z",
+  "Updated": "2026-06-21T16:53:07.6207303Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "ACME_HR_Library1",
+  "ProjectType": "Library",
+  "Description": "",
+  "MainFile": "NewActivity.xaml"
+}

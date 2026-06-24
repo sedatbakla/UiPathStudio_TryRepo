@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'Save Vendor'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "r4lMaBsGfUOTPFP3rkeJig",
+  "Reference": "UMBnnWs3CEOd91ASEXQ89g/r4lMaBsGfUOTPFP3rkeJig",
+  "ParentRef": "UMBnnWs3CEOd91ASEXQ89g/mHyhCFe4T0WylnnRafJ-uA",
+  "Created": "2026-06-21T17:05:39.6251058Z",
+  "Updated": "2026-06-21T17:05:39.6251058Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

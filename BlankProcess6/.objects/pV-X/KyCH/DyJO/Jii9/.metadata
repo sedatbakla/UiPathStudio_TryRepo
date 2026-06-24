@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save Vendor",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Jii9ReHKK0uthXc94Dx2YA",
+  "Reference": "UMBnnWs3CEOd91ASEXQ89g/Jii9ReHKK0uthXc94Dx2YA",
+  "ParentRef": "UMBnnWs3CEOd91ASEXQ89g/DyJOYMPZOUeOOUF0T1ofow",
+  "Created": "2026-06-21T16:59:31.3489128Z",
+  "Updated": "2026-06-21T16:59:31.3489128Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

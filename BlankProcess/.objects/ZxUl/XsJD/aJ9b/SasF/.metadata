@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Beverages and Catering",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "SasFgyal7EmOoxujOuJF7Q",
+  "Reference": "Aubf9CjewkiFwZSHAPMZRA/SasFgyal7EmOoxujOuJF7Q",
+  "ParentRef": "Aubf9CjewkiFwZSHAPMZRA/aJ9bO8rwCkG7goSgC8-CAg",
+  "Created": "2026-06-20T01:42:05.3163715Z",
+  "Updated": "2026-06-20T01:42:05.3163715Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

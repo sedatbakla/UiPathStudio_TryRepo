@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RU567434",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TTMYvduPaE2OEyslAnFarQ",
+  "Reference": "Aubf9CjewkiFwZSHAPMZRA/TTMYvduPaE2OEyslAnFarQ",
+  "ParentRef": "Aubf9CjewkiFwZSHAPMZRA/aJ9bO8rwCkG7goSgC8-CAg",
+  "Created": "2026-06-20T01:38:43.9708602Z",
+  "Updated": "2026-06-20T01:38:43.9708602Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

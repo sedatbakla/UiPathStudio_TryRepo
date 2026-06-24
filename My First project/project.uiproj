@@ -1,0 +1,6 @@
+{
+  "Name": "My First project",
+  "ProjectType": "Process",
+  "Description": "Boş İşlem",
+  "MainFile": "Main.xaml"
+}

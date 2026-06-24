@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Country",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "5c5jWIu4n0uNnn_nX86XMg",
+  "Reference": "UMBnnWs3CEOd91ASEXQ89g/5c5jWIu4n0uNnn_nX86XMg",
+  "ParentRef": "UMBnnWs3CEOd91ASEXQ89g/DyJOYMPZOUeOOUF0T1ofow",
+  "Created": "2026-06-21T16:58:31.3528499Z",
+  "Updated": "2026-06-21T16:58:31.3528499Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
