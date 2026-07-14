@@ -1,0 +1,6 @@
+{
+  "Name": "PracticeProject_WorkflowAnalyzer",
+  "ProjectType": "Process",
+  "Description": "Process for running a simple interest calculator. Practice using Workflow Analyzer.",
+  "MainFile": "Main.xaml"
+}

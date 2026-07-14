@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="KHtdSGUyVke3vS303n7Ypw" Reference="qjANPkQBVkOI77s9oRtdLA/qKu9hf2iB0afsrbm7QxDeg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Chrome" ContentHash="4WM3ilTv60uWsZjrPEVKlg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAABGdBTUEAAYagMeiWXwAAATZJREFUSEvtk1kNhEAQBVcXAjCAAARgAAEYQAD/GEAABhCAAAwggE2RNHlzkN0sR/aDSiYhc3T19DSv5WZe/sTVPMLT+S/hNE3LMAzrmOfZX/6JqBBBnudLkiTOqKoqEDdNs61/QyDsui4Q6SARlR4SUkINzE0BAbezNSTGIWFd1+vBNE2D0kFRFFsyhgo5Qwz2keA4js55cIT2bmVZ6vQGFfATUaH/7iTuSx1hrGSfUCGJkhCJZVkWVANOFept2rbd5knAiAp5hxh60NhrGhrO5q35wBHGmkJhnXehIYxDQv0H+VY0wJ5QK6CxdksK2mnciID6DzL0rVSoiVi1aB4lENJlfnvr8G+uQoJz1jqU0fe9sz8QGgQmYzK1m8aahn22h3V+DZP7ycGu8Coe4ek8wtO5XfgGVocJtnI2RaYAAAAASUVORK5CYII=" Reference="qjANPkQBVkOI77s9oRtdLA/qKu9hf2iB0afsrbm7QxDeg" Selector="&lt;html app='chrome.exe' title='SHA-1 Hash Generator Online Tool' /&gt;" Url="[in_SHA1URL]" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="d1700fc38c7011d5f7ae92aab486cade.jpg" xmlns="">0V5WXynXOrEKOQJGhjPnI6w</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsVariable="False" Name="in_SHA1URL" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

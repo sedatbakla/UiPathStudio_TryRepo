@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oT6y5pPta0aWbciLyvuc3A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="codebeautify.org/sha1-hash-generator" DesignTimeRectangle="506, 601, 909, 192" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='outputTextArea' tag='TEXTAREA' /&gt;" Guid="8fa72eee-9af8-4393-9235-ba371a054d32" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA-1 Hash Generator Online Tool' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6acaa055e296642c2721cd7383ba2f07.jpg" xmlns="">0449RYueGPEmEMljrA6YxtA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

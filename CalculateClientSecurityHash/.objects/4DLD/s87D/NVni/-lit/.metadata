@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Tamam",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "-litUdVS1U6oX3m9EKubcg",
+  "Reference": "qjANPkQBVkOI77s9oRtdLA/-litUdVS1U6oX3m9EKubcg",
+  "ParentRef": "qjANPkQBVkOI77s9oRtdLA/NVni8kDDf0aGHlaybfqlQw",
+  "Created": "2026-07-08T12:24:57.372496Z",
+  "Updated": "2026-07-08T12:24:57.372496Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

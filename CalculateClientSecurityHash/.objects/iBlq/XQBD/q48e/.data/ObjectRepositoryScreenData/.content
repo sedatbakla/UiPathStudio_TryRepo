@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="OPTzyQ-z3kWxDkMjelmxrg" Reference="qjANPkQBVkOI77s9oRtdLA/q48ed237N0iCfqvMINEyRA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Chrome" ContentHash="vB7UodgUlkG9PT6PgWczsg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAABGdBTUEAAYagMeiWXwAAATZJREFUSEvtk1kNhEAQBVcXAjCAAARgAAEYQAD/GEAABhCAAAwggE2RNHlzkN0sR/aDSiYhc3T19DSv5WZe/sTVPMLT+S/hNE3LMAzrmOfZX/6JqBBBnudLkiTOqKoqEDdNs61/QyDsui4Q6SARlR4SUkINzE0BAbezNSTGIWFd1+vBNE2D0kFRFFsyhgo5Qwz2keA4js55cIT2bmVZ6vQGFfATUaH/7iTuSx1hrGSfUCGJkhCJZVkWVANOFept2rbd5knAiAp5hxh60NhrGhrO5q35wBHGmkJhnXehIYxDQv0H+VY0wJ5QK6CxdksK2mnciID6DzL0rVSoiVi1aB4lENJlfnvr8G+uQoJz1jqU0fe9sz8QGgQmYzK1m8aahn22h3V+DZP7ycGu8Coe4ek8wtO5XfgGVocJtnI2RaYAAAAASUVORK5CYII=" Reference="qjANPkQBVkOI77s9oRtdLA/q48ed237N0iCfqvMINEyRA" Selector="&lt;html app='chrome.exe' title='SHA-1 Hash Generator Online Tool' /&gt;" Url="https://codebeautify.org/sha1-hash-generator" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="df75262986111ea6e880afa12e746909.jpg" xmlns="">00b6BE39_aEOXzZOs0RFCCA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ACME Sistem 1 - Giriş Yap",
+  "Type": "Screen",
+  "Id": "kZdrsrg0CUSQffC0Wr409g",
+  "Reference": "qjANPkQBVkOI77s9oRtdLA/kZdrsrg0CUSQffC0Wr409g",
+  "ParentRef": "qjANPkQBVkOI77s9oRtdLA/s87D9FS3rUaR4VkL1WJXDw",
+  "Created": "2026-07-07T13:43:38.5682919Z",
+  "Updated": "2026-07-07T13:43:38.5682919Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

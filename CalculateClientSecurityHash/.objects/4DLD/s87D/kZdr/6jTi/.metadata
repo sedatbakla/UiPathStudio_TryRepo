@@ -1,0 +1,14 @@
+﻿{
+  "Name": "E-posta",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6jTi35yYR0SNeB20fbOFnw",
+  "Reference": "qjANPkQBVkOI77s9oRtdLA/6jTi35yYR0SNeB20fbOFnw",
+  "ParentRef": "qjANPkQBVkOI77s9oRtdLA/kZdrsrg0CUSQffC0Wr409g",
+  "Created": "2026-07-07T13:43:53.6409901Z",
+  "Updated": "2026-07-07T13:43:53.6409901Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome ACME Sistem 1 - Giriş Yap",
+  "Type": "App",
+  "Id": "4DLDjjHALEyVJF6NDPJy2Q",
+  "Reference": "qjANPkQBVkOI77s9oRtdLA/4DLDjjHALEyVJF6NDPJy2Q",
+  "Created": "2026-07-07T13:43:38.5092811Z",
+  "Updated": "2026-07-07T13:43:38.5092811Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

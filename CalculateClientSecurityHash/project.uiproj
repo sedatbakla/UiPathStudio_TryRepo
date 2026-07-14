@@ -1,0 +1,6 @@
+{
+  "Name": "CalculateClientSecurityHash",
+  "ProjectType": "Process",
+  "Description": "Automates ACME System 1 WI5 work items and calculates client security hash.",
+  "MainFile": "Main.xaml"
+}

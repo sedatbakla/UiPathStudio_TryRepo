@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome SHA-1 Hash Generator Online Tool(1)",
+  "Type": "Screen",
+  "Id": "q48ed237N0iCfqvMINEyRA",
+  "Reference": "qjANPkQBVkOI77s9oRtdLA/q48ed237N0iCfqvMINEyRA",
+  "ParentRef": "qjANPkQBVkOI77s9oRtdLA/XQBDD8_ClE-vXJ_KzOkCPA",
+  "Created": "2026-07-07T15:38:30.251134Z",
+  "Updated": "2026-07-07T15:38:30.251134Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
